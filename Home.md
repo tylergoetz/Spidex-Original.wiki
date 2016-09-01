@@ -9,5 +9,6 @@ Welcome to the SpideX wiki!
 
 * audio track
 * midi track
-##create a 'time-scale' that syncs audio and midi playback to a specified BPM (beats per minute)
+
+## create a 'time-scale' that syncs audio and midi playback to a specified BPM (beats per minute)
 
